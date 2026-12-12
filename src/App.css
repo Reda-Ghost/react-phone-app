@@ -1,8 +1,2 @@
-* {
-  box-sizing: border-box;
-  font-family: sans-serif;
-}
-.area {
-  padding: 15px 10px;
-  margin-top: 25px;
-}
+@import "tailwindcss";
+
